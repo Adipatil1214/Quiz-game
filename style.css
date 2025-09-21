@@ -1,0 +1,156 @@
+/* ================= BODY & GENERAL CONTAINER ================= */
+body {
+    font-family: Arial, sans-serif;
+    background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1350&q=80') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: rgba(255,255,255,0.95);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    width: 400px;
+    max-width: 90%;
+    text-align: center;
+}
+
+/* ================= START SCREEN ================= */
+#start-screen input {
+    width: 80%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+#start-btn {
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+#start-btn:hover {
+    background-color: #0056b3;
+}
+
+/* ================= QUIZ ================= */
+#counter {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #007BFF;
+}
+
+#question {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+#options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.option-btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+    border: 1px solid #007BFF;
+    border-radius: 5px;
+    background-color: #e0f0ff;
+    color: #007BFF;
+    font-weight: bold;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.option-btn:hover {
+    background-color: #c0e0ff;
+}
+
+.option-btn.correct {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.option-btn.wrong {
+    background-color: #F44336;
+    color: white;
+}
+
+#next-btn {
+    padding: 10px 20px;
+    margin-top: 15px;
+    cursor: pointer;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+#next-btn:hover {
+    background-color: #0056b3;
+}
+
+/* ================= LEADERBOARD ================= */
+#leaderboard-container h2 {
+    margin-bottom: 15px;
+    color: #007BFF;
+}
+
+#leaderboard {
+    list-style: decimal inside;
+    padding: 0;
+    margin: 0 0 20px 0;
+    font-weight: bold;
+    color: #333;
+}
+
+#leaderboard li {
+    background-color: #e0f0ff;
+    margin: 5px 0;
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-align: left;
+}
+
+#restart-btn {
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+#restart-btn:hover {
+    background-color: #218838;
+}
+
+/* ================= RESPONSIVE ================= */
+@media screen and (max-width: 450px) {
+    .container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    #question {
+        font-size: 16px;
+    }
+
+    .option-btn, #start-btn, #next-btn, #restart-btn {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+}
